@@ -1,0 +1,158 @@
+{
+  "database": "C:\\Projeler\\satranc_zorluk_tahmini\\data\\puzzles.db",
+  "utc": "2026-11-29T10:06:14.997010+00:00",
+  "expected_counts": {
+    "train": 3858440,
+    "val": 482400,
+    "test": 482428
+  },
+  "raw": [
+    {
+      "split": "test",
+      "n": 482428,
+      "mean_rating": 1498.9059693881782,
+      "min_rd": 66,
+      "max_rd": 90,
+      "bad_rd": 0,
+      "malformed_fen": 0
+    },
+    {
+      "split": "train",
+      "n": 3858440,
+      "mean_rating": 1499.4356035081535,
+      "min_rd": 45,
+      "max_rd": 90,
+      "bad_rd": 0,
+      "malformed_fen": 0
+    },
+    {
+      "split": "val",
+      "n": 482400,
+      "mean_rating": 1498.2184411276949,
+      "min_rd": 63,
+      "max_rd": 90,
+      "bad_rd": 0,
+      "malformed_fen": 0
+    }
+  ],
+  "counts_match": true,
+  "fen_overlap": {
+    "distinct_fens": 4798077,
+    "train_val_groups": 3121,
+    "train_test_groups": 3101,
+    "val_test_groups": 721,
+    "affected_train_rows": 12363,
+    "affected_val_rows": 3810,
+    "affected_test_rows": 3773,
+    "test_rows_seen_in_train": 3531
+  },
+  "features": {
+    "structural_features": {
+      "coverage": [
+        {
+          "split": "test",
+          "raw_n": 482428,
+          "missing_rows": 0
+        },
+        {
+          "split": "train",
+          "raw_n": 3858440,
+          "missing_rows": 0
+        },
+        {
+          "split": "val",
+          "raw_n": 482400,
+          "missing_rows": 0
+        }
+      ],
+      "orphan_rows": 0,
+      "duplicate_ids": 0,
+      "invalid_numeric_cells": {}
+    },
+    "maia2_features": {
+      "coverage": [
+        {
+          "split": "test",
+          "raw_n": 482428,
+          "missing_rows": 0
+        },
+        {
+          "split": "train",
+          "raw_n": 3858440,
+          "missing_rows": 0
+        },
+        {
+          "split": "val",
+          "raw_n": 482400,
+          "missing_rows": 0
+        }
+      ],
+      "orphan_rows": 0,
+      "duplicate_ids": 0,
+      "invalid_numeric_cells": {}
+    },
+    "maia2_ply3_features": {
+      "coverage": [
+        {
+          "split": "test",
+          "raw_n": 482428,
+          "missing_rows": 0
+        },
+        {
+          "split": "train",
+          "raw_n": 3858440,
+          "missing_rows": 0
+        },
+        {
+          "split": "val",
+          "raw_n": 482400,
+          "missing_rows": 0
+        }
+      ],
+      "orphan_rows": 0,
+      "duplicate_ids": 0,
+      "invalid_numeric_cells": {}
+    },
+    "maia2_v4_features": {
+      "coverage": [
+        {
+          "split": "test",
+          "raw_n": 482428,
+          "missing_rows": 0
+        },
+        {
+          "split": "train",
+          "raw_n": 3858440,
+          "missing_rows": 0
+        },
+        {
+          "split": "val",
+          "raw_n": 482400,
+          "missing_rows": 0
+        }
+      ],
+      "orphan_rows": 0,
+      "duplicate_ids": 0,
+      "invalid_numeric_cells": {}
+    }
+  },
+  "v4_join": [
+    {
+      "split": "test",
+      "n": 482428
+    },
+    {
+      "split": "train",
+      "n": 3858440
+    },
+    {
+      "split": "val",
+      "n": 482400
+    }
+  ],
+  "limitations": [
+    "FEN normalization drops only halfmove and fullmove counters; this checks raw FEN, not solver position after Moves[0], transpositions or near-duplicates.",
+    "Finite default feature vectors cannot be distinguished from successful inference without extraction logs or flags.",
+    "No model evaluation or training is performed."
+  ]
+}

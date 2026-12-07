@@ -1,8 +1,14 @@
+
 # Veri
 data/
 *.db
 *.csv
 *.csv.zst
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.npy
+*.npz
 
 # Eğitilmiş modeller ve ön-eğitimli ağırlıklar
 models/
@@ -12,11 +18,15 @@ models_v3_full/
 maia2_models/
 models_v3_1/
 models_v4/
-*.npz
+models_v4_*/
+
 *.joblib
 *.cbm
 *.pkl
 *.pt
+
+# Stockfish
+stockfish/
 
 # Python
 __pycache__/

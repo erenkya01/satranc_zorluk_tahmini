@@ -1,0 +1,87 @@
+{
+  "source": "C:\\Projeler\\satranc_zorluk_tahmini\\data\\testing_data_cropped.csv",
+  "prediction_file": "C:\\Projeler\\satranc_zorluk_tahmini\\models_v4\\external_validation_v4.csv",
+  "n_full": 2235,
+  "n_unseen_db": 2220,
+  "id_matches": {
+    "unseen_db": 2223,
+    "train": 9,
+    "val": 3
+  },
+  "fen_matches": {
+    "unseen_db": 2232,
+    "train": 3
+  },
+  "union_matches": {
+    "unseen_db": 2220,
+    "train": 12,
+    "val": 3
+  },
+  "full": {
+    "success_prob_rapid_1550": {
+      "n": 2235,
+      "pearson_r": -0.6863123096811157,
+      "spearman_rho": -0.6672229010488347,
+      "pearson_p": 4.040437018904e-311
+    },
+    "success_prob_blitz_1550": {
+      "n": 2235,
+      "pearson_r": -0.6518155151932474,
+      "spearman_rho": -0.6324490028505816,
+      "pearson_p": 1.575186878948686e-270
+    }
+  },
+  "unseen_db": {
+    "success_prob_rapid_1550": {
+      "n": 2220,
+      "pearson_r": -0.6876134395854347,
+      "spearman_rho": -0.668752121486658,
+      "pearson_p": 1.12430514301157e-310
+    },
+    "success_prob_blitz_1550": {
+      "n": 2220,
+      "pearson_r": -0.6532428172451991,
+      "spearman_rho": -0.6342602726726515,
+      "pearson_p": 2.7362368247556137e-270
+    }
+  },
+  "groups_unseen_db": {
+    "easy": {
+      "n": 341,
+      "mean_pred_rating": 1164.1524926686218,
+      "mean_rapid_1550": 0.8155236558148566
+    },
+    "middle": {
+      "n": 312,
+      "mean_pred_rating": 1424.6602564102564,
+      "mean_rapid_1550": 0.5645200696954631
+    },
+    "hard": {
+      "n": 1567,
+      "mean_pred_rating": 1768.2782386726228,
+      "mean_rapid_1550": 0.1467542664511206
+    }
+  },
+  "excluded_ids": [
+    "p0009",
+    "p0507",
+    "p0519",
+    "p1149",
+    "p1127",
+    "p1741",
+    "p2847",
+    "p3213",
+    "p3353",
+    "p3563",
+    "p4279",
+    "p4429",
+    "p5009",
+    "p4989",
+    "p5611"
+  ],
+  "limitations": [
+    "Raw FEN first four fields and PuzzleId only; no solver-position or pretraining overlap audit.",
+    "Probability provenance not verified; correlation is not Elo calibration.",
+    "Saved predictions are checked by identity and input, not independently recomputed."
+  ]
+}

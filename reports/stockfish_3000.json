@@ -1,0 +1,199 @@
+{
+  "scope": "Matched random original train/validation subsets; reused validation for early stopping and development. No test access. No new independent evaluation. Raw FEN overlap remains possible. Pilot results not directly comparable to full-data RMSE.",
+  "engine": {
+    "name": "Stockfish 19",
+    "author": "the Stockfish developers (see AUTHORS file)"
+  },
+  "config": {
+    "binary_sha256": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+    "cols": [
+      "sf_has_ply3",
+      "sf_p1_best_score",
+      "sf_p1_has_second",
+      "sf_p1_best_second_gap",
+      "sf_p1_top3_near100",
+      "sf_p1_solution_rank_capped4",
+      "sf_p1_solution_in_top3",
+      "sf_p1_solution_gap_if_top3",
+      "sf_p1_best_mate_flag",
+      "sf_p1_best_mate_distance_signed",
+      "sf_p1_shallow_best_agrees",
+      "sf_p1_shallow_solution_best",
+      "sf_p1_score_change",
+      "sf_p1_search_depth",
+      "sf_p3_best_score",
+      "sf_p3_has_second",
+      "sf_p3_best_second_gap",
+      "sf_p3_top3_near100",
+      "sf_p3_solution_rank_capped4",
+      "sf_p3_solution_in_top3",
+      "sf_p3_solution_gap_if_top3",
+      "sf_p3_best_mate_flag",
+      "sf_p3_best_mate_distance_signed",
+      "sf_p3_shallow_best_agrees",
+      "sf_p3_shallow_solution_best",
+      "sf_p3_score_change",
+      "sf_p3_search_depth"
+    ],
+    "engine": {
+      "author": "the Stockfish developers (see AUTHORS file)",
+      "name": "Stockfish 19"
+    },
+    "hash_mb": 32,
+    "nodes": 3000,
+    "schema": "sf_pilot_1",
+    "threads": 1
+  },
+  "params": {
+    "n_estimators": 3000,
+    "learning_rate": 0.042,
+    "num_leaves": 63,
+    "min_child_samples": 45,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.7,
+    "reg_alpha": 1.0,
+    "reg_lambda": 5.0,
+    "n_jobs": -1,
+    "random_state": 42,
+    "verbose": -1
+  },
+  "train_n": 75000,
+  "val_n": 15000,
+  "load_seconds": 654.2610780999821,
+  "extraction_seconds": 1892.5555833000108,
+  "results": {
+    "structural_139": {
+      "n": 15000,
+      "rmse": 251.23056875502863,
+      "mae": 195.90420251018685,
+      "bias": -0.05059538125195492,
+      "over_500": 0.05146666666666667,
+      "within_300": 0.7808666666666667,
+      "r2": 0.7226494016392164,
+      "actual_2300_plus": {
+        "n": 809,
+        "rmse": 396.97969162270334,
+        "mae": 342.32396351695957,
+        "bias": -336.9701296612403,
+        "over_500": 0.19777503090234858,
+        "within_300": 0.4511742892459827,
+        "recall": 0.18046971569839307,
+        "precision": 0.6083333333333333
+      },
+      "actual_bands": {
+        "<1100": {
+          "n": 3432,
+          "rmse": 236.61007368684642,
+          "mae": 183.1967135487697,
+          "bias": 152.74610104927802,
+          "over_500": 0.043706293706293704,
+          "within_300": 0.8094405594405595
+        },
+        "1100-1499": {
+          "n": 4494,
+          "rmse": 226.71866740247202,
+          "mae": 177.42430866791207,
+          "bias": 72.61053956539902,
+          "over_500": 0.033600356030262575,
+          "within_300": 0.8206497552291945
+        },
+        "1500-1899": {
+          "n": 3676,
+          "rmse": 226.9336603010994,
+          "mae": 179.16890883276488,
+          "bias": -39.339965462299226,
+          "over_500": 0.031556039173014146,
+          "within_300": 0.8250816104461371
+        },
+        "1900-2299": {
+          "n": 2589,
+          "rmse": 282.6333861215805,
+          "mae": 222.83587417742928,
+          "bias": -167.66039644320173,
+          "over_500": 0.07531865585168018,
+          "within_300": 0.7141753572808034
+        },
+        "2300+": {
+          "n": 809,
+          "rmse": 396.97969162270334,
+          "mae": 342.32396351695957,
+          "bias": -336.9701296612403,
+          "over_500": 0.19777503090234858,
+          "within_300": 0.4511742892459827
+        }
+      },
+      "best_iteration": 1802,
+      "seconds": 41.31292759999633
+    },
+    "stockfish_166": {
+      "n": 15000,
+      "rmse": 247.95596498955226,
+      "mae": 192.999079117366,
+      "bias": 0.6976816795434346,
+      "over_500": 0.049466666666666666,
+      "within_300": 0.7878,
+      "r2": 0.7298323999137567,
+      "actual_2300_plus": {
+        "n": 809,
+        "rmse": 378.8612788435511,
+        "mae": 323.3749548889751,
+        "bias": -317.35855527614007,
+        "over_500": 0.173053152039555,
+        "within_300": 0.5006180469715699,
+        "recall": 0.22126081582200247,
+        "precision": 0.6605166051660517
+      },
+      "actual_bands": {
+        "<1100": {
+          "n": 3432,
+          "rmse": 234.165555140456,
+          "mae": 180.86027511689636,
+          "bias": 150.18031587121456,
+          "over_500": 0.04224941724941725,
+          "within_300": 0.8161421911421911
+        },
+        "1100-1499": {
+          "n": 4494,
+          "rmse": 226.61878564587255,
+          "mae": 176.34909967608212,
+          "bias": 71.87822606032326,
+          "over_500": 0.03226524254561638,
+          "within_300": 0.8197596795727636
+        },
+        "1500-1899": {
+          "n": 3676,
+          "rmse": 224.0064171894565,
+          "mae": 176.77780296087053,
+          "bias": -38.84990413013291,
+          "over_500": 0.031556039173014146,
+          "within_300": 0.8302502720348205
+        },
+        "1900-2299": {
+          "n": 2589,
+          "rmse": 279.7888303666053,
+          "mae": 220.2840194768819,
+          "bias": -165.47665044078167,
+          "over_500": 0.07570490536886829,
+          "within_300": 0.7242178447276941
+        },
+        "2300+": {
+          "n": 809,
+          "rmse": 378.8612788435511,
+          "mae": 323.3749548889751,
+          "bias": -317.35855527614007,
+          "over_500": 0.173053152039555,
+          "within_300": 0.5006180469715699
+        }
+      },
+      "best_iteration": 1578,
+      "seconds": 34.82141770000453
+    }
+  },
+  "delta_rmse": -3.274603765476371,
+  "limitations": [
+    "Finite node budgets, top-three alternatives only; rank 4 means absent from top three, not exact rank. Scores are solver-perspective engine estimates, mate scores mapped using 10000; not human difficulty.",
+    "Only Ply1 and Ply3, known solution required. Existing NPZ lacked original IDs; structural experiment IDs reused.",
+    "Cache keyed by engine binary, parameters and FEN/moves/ID; resumed extraction time may exclude earlier work."
+  ]
+}

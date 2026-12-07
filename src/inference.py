@@ -10,8 +10,9 @@ import numpy as np
 import xgboost as xgb
 from catboost import CatBoostRegressor
 
-DB_PATH = Path("data") / "puzzles.db"
-MAIA2_SAVE_ROOT = Path("maia2_models")
+ROOT_DIR = Path(__file__).resolve().parent.parent if Path(__file__).resolve().parent.name == "src" else Path(__file__).resolve().parent
+DB_PATH = ROOT_DIR / "data" / "puzzles.db"
+MAIA2_SAVE_ROOT = ROOT_DIR / "maia2_models"
 ELO_LEVELS_P1 = [1100, 1300, 1500, 1700, 1900]
 ELO_LEVELS_P3 = [1100, 1500, 1900]
 
@@ -202,7 +203,9 @@ def _eval_single_board_probs(net, rt, fen_str: str, elo_val: int):
     elo_cat = m2_inf.map_to_category(elo_val, elo_dict)
     elo_t = torch.tensor([elo_cat], dtype=torch.long, device=device)
     with torch.inference_mode():
-        out = net(boards_t, elo_t, elo_t)
+        # Match the mixed-precision forward pass used by offline feature extraction.
+        with torch.amp.autocast("cuda", enabled=(device.type == "cuda")):
+            out = net(boards_t, elo_t, elo_t)
         logits = (out[0] if isinstance(out, (tuple, list)) else out).float()
         masked_logits = torch.where(legal_t > 0.5, logits, neg_inf)
         probs = torch.softmax(masked_logits, dim=-1)[0]
@@ -498,6 +501,8 @@ def parse_moves_sequence(fen: str, moves_raw: str) -> list[chess.Move]:
     tokens = [t for t in tokens if t and t not in ("1-0", "0-1", "1/2-1/2", "*")]
 
     board = chess.Board(fen)
+    if not board.is_valid():
+        raise ValueError("Geçersiz satranç pozisyonu (FEN).")
     parsed_moves = []
     for tok in tokens:
         try:
@@ -506,6 +511,8 @@ def parse_moves_sequence(fen: str, moves_raw: str) -> list[chess.Move]:
                 mv = board.parse_san(tok)
         except ValueError:
             mv = board.parse_san(tok)
+        if mv not in board.legal_moves:
+            raise ValueError(f"Yasal olmayan hamle: {tok}")
         parsed_moves.append(mv)
         board.push(mv)
     return parsed_moves
@@ -515,18 +522,18 @@ class PuzzleDifficultyPredictor:
     def __init__(self, model_dir: str | Path | None = None):
         if model_dir is not None:
             self.model_dir = Path(model_dir)
-        elif Path("models_v4").exists():
-            self.model_dir = Path("models_v4")
-        elif Path("models_v3_1").exists():
-            self.model_dir = Path("models_v3_1")
-        elif Path("models_v3_full").exists():
-            self.model_dir = Path("models_v3_full")
-        elif Path("models_hybrid_maia2").exists():
-            self.model_dir = Path("models_hybrid_maia2")
-        elif Path("models_structural_only").exists():
-            self.model_dir = Path("models_structural_only")
+        elif (ROOT_DIR / "models_v4").exists():
+            self.model_dir = (ROOT_DIR / "models_v4")
+        elif (ROOT_DIR / "models_v3_1").exists():
+            self.model_dir = (ROOT_DIR / "models_v3_1")
+        elif (ROOT_DIR / "models_v3_full").exists():
+            self.model_dir = (ROOT_DIR / "models_v3_full")
+        elif (ROOT_DIR / "models_hybrid_maia2").exists():
+            self.model_dir = (ROOT_DIR / "models_hybrid_maia2")
+        elif (ROOT_DIR / "models_structural_only").exists():
+            self.model_dir = (ROOT_DIR / "models_structural_only")
         else:
-            self.model_dir = Path("models")
+            self.model_dir = (ROOT_DIR / "models")
 
         self.is_v4 = (self.model_dir / "lgb_v4.joblib").exists()
         self.is_v3 = (self.model_dir / "lgb_v3.joblib").exists() or self.is_v4
@@ -880,7 +887,10 @@ class PuzzleDifficultyPredictor:
         X = np.array([[feat_dict[col] for col in self.feature_cols]], dtype=np.float32)
         return X, feat_dict, states, solver_color
 
-    def predict(self, fen: str, moves_raw: str, puzzle_id: str | None = None) -> dict:
+    def predict(self, fen: str, moves_raw: str, puzzle_id: str | None = None, *, use_calibration: bool | None = None) -> dict:
+        # Older model versions retain their original default.
+        if use_calibration is None:
+            use_calibration = not self.is_v4
         X, feat_dict, states, solver_color = self.extract_features_and_states(
             fen, moves_raw, puzzle_id=puzzle_id
         )
@@ -944,6 +954,9 @@ class PuzzleDifficultyPredictor:
         else:
             p_final = float(self.calibrator.predict([[p_after_res]])[0])
 
+        p_calibrated = p_final
+        p_final = p_calibrated if use_calibration else p_after_res
+
         if self.is_hybrid and getattr(self, "uncertainty_models", None) is not None:
             pred_log_var = float(np.mean([um.predict(X_meta)[0] for um in self.uncertainty_models]))
             expected_margin = float(
@@ -958,9 +971,14 @@ class PuzzleDifficultyPredictor:
 
         return {
             "predicted_rating": round(p_final),
-            "expected_margin": round(expected_margin),
-            "ci_low": round(p_final - expected_margin),
-            "ci_high": round(p_final + expected_margin),
+            "prediction_stage": "calibrated" if use_calibration else "residual",
+            "residual_rating": round(p_after_res),
+            "calibrated_rating": round(p_calibrated),
+            "uncertainty_score": round(expected_margin) if use_calibration else None,
+            # Legacy fields: not statistical prediction intervals.
+            "expected_margin": round(expected_margin) if use_calibration else None,
+            "ci_low": round(p_final - expected_margin) if use_calibration else None,
+            "ci_high": round(p_final + expected_margin) if use_calibration else None,
             "solver_color": "Beyaz" if solver_color == chess.WHITE else "Siyah",
             "is_hybrid": self.is_hybrid,
             "is_v3": self.is_v3,
@@ -971,7 +989,9 @@ class PuzzleDifficultyPredictor:
                 "CatBoost": round(p_cat, 1),
                 "3'lü Topluluk (Ensemble)": round(p_ens, 1),
                 "Artık Düzeltme (Residual)": round(self.alpha * res_pred, 1),
-                "Nihai Tahmin (Kalibreli)": round(p_final, 1),
+                "Residual Sonrası Tahmin": round(p_after_res, 1),
+                "Kalibrasyon Sonrası Tahmin": round(p_calibrated, 1),
+                "Seçilen Nihai Tahmin": round(p_final, 1),
             },
             "features": feat_dict,
             "states": states,

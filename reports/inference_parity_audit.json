@@ -1,0 +1,2520 @@
+{
+  "sample_n": 30,
+  "feature_n": 107,
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "summary": {
+    "cached": {
+      "successful": 30,
+      "failed": 0,
+      "exact_within_tolerance": 30,
+      "features_with_mismatch": {}
+    },
+    "live": {
+      "successful": 30,
+      "failed": 0,
+      "exact_within_tolerance": 1,
+      "features_with_mismatch": {
+        "maia_prob_1100": {
+          "mismatch_count": 11,
+          "max_abs_diff": 0.0020788609981536865
+        },
+        "maia_prob_1300": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.003670036792755127
+        },
+        "maia_prob_1500": {
+          "mismatch_count": 12,
+          "max_abs_diff": 0.002584993839263916
+        },
+        "maia_prob_1700": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.0019443631172180176
+        },
+        "maia_prob_1900": {
+          "mismatch_count": 9,
+          "max_abs_diff": 0.002911090850830078
+        },
+        "maia_prob_mean": {
+          "mismatch_count": 17,
+          "max_abs_diff": 0.001175612211227417
+        },
+        "maia_prob_slope": {
+          "mismatch_count": 19,
+          "max_abs_diff": 0.0029053837060928345
+        },
+        "maia_top1_prob_1500": {
+          "mismatch_count": 13,
+          "max_abs_diff": 0.0026485323905944824
+        },
+        "maia_prob_ratio_1500": {
+          "mismatch_count": 2,
+          "max_abs_diff": 0.0009440779685974121
+        },
+        "maia_entropy_1500": {
+          "mismatch_count": 19,
+          "max_abs_diff": 0.009241223335266113
+        },
+        "maia_entropy_1900": {
+          "mismatch_count": 19,
+          "max_abs_diff": 0.0032660961151123047
+        },
+        "maia_p3_prob_1100": {
+          "mismatch_count": 7,
+          "max_abs_diff": 0.0015577077865600586
+        },
+        "maia_p3_prob_1500": {
+          "mismatch_count": 6,
+          "max_abs_diff": 0.0010027587413787842
+        },
+        "maia_p3_prob_1900": {
+          "mismatch_count": 3,
+          "max_abs_diff": 0.001150578260421753
+        },
+        "maia_p3_entropy_1500": {
+          "mismatch_count": 11,
+          "max_abs_diff": 0.00309830904006958
+        },
+        "maia_top1_prob_1900": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.0028261542320251465
+        },
+        "maia_top2_prob_1900": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.002911090850830078
+        },
+        "maia_top1_top2_gap_1900": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.005737245082855225
+        },
+        "maia_move_rank_1900": {
+          "mismatch_count": 1,
+          "max_abs_diff": 1.0
+        },
+        "maia_prob_ratio_1900": {
+          "mismatch_count": 3,
+          "max_abs_diff": 0.005274832248687744
+        },
+        "maia_blitz_prob_1500": {
+          "mismatch_count": 6,
+          "max_abs_diff": 0.0017634034156799316
+        },
+        "maia_blitz_prob_1900": {
+          "mismatch_count": 10,
+          "max_abs_diff": 0.001910477876663208
+        },
+        "maia_rapid_minus_blitz_1900": {
+          "mismatch_count": 21,
+          "max_abs_diff": 0.0029183030128479004
+        },
+        "maia_blitz_trap_gap_1900": {
+          "mismatch_count": 3,
+          "max_abs_diff": 0.003081023693084717
+        },
+        "opp_p2_entropy_1900": {
+          "mismatch_count": 8,
+          "max_abs_diff": 0.0025795698165893555
+        },
+        "opp_p2_top1_prob_1900": {
+          "mismatch_count": 4,
+          "max_abs_diff": 0.002985328435897827
+        },
+        "opp_p2_sol_prob_1900": {
+          "mismatch_count": 5,
+          "max_abs_diff": 0.003834068775177002
+        },
+        "maia_p5_prob_1500": {
+          "mismatch_count": 2,
+          "max_abs_diff": 0.0011540651321411133
+        },
+        "maia_chain_prob_1500": {
+          "mismatch_count": 13,
+          "max_abs_diff": 0.0014477968215942383
+        },
+        "maia_chain_prob_1900": {
+          "mismatch_count": 8,
+          "max_abs_diff": 0.0029105693101882935
+        },
+        "maia_min_prob_1500": {
+          "mismatch_count": 11,
+          "max_abs_diff": 0.0017299950122833252
+        },
+        "maia_log_prob_1900": {
+          "mismatch_count": 13,
+          "max_abs_diff": 0.011768221855163574
+        },
+        "maia_p3_log_prob_1900": {
+          "mismatch_count": 5,
+          "max_abs_diff": 0.006414651870727539
+        },
+        "maia_p3_slope": {
+          "mismatch_count": 11,
+          "max_abs_diff": 0.00156421959400177
+        },
+        "maia_full_chain_prob_1900": {
+          "mismatch_count": 7,
+          "max_abs_diff": 0.0029105693101882935
+        },
+        "maia_full_chain_log_1900": {
+          "mismatch_count": 12,
+          "max_abs_diff": 0.011767864227294922
+        },
+        "maia_min_chain_prob_1900": {
+          "mismatch_count": 8,
+          "max_abs_diff": 0.002911090850830078
+        },
+        "maia_rank_sum_1900": {
+          "mismatch_count": 1,
+          "max_abs_diff": 1.0
+        },
+        "maia_trap_severity_1900": {
+          "mismatch_count": 2,
+          "max_abs_diff": 0.003081023693084717
+        },
+        "maia_calc_burden_1900": {
+          "mismatch_count": 5,
+          "max_abs_diff": 0.0047762393951416016
+        }
+      }
+    }
+  },
+  "prediction_difference": {
+    "n": 30,
+    "mean_abs_elo": 1.5333333333333334,
+    "max_abs_elo": 10
+  },
+  "rows": [
+    {
+      "puzzle_id": "008cl",
+      "raw_side": "w",
+      "depth_group": "one",
+      "rating": 858,
+      "cached": {
+        "predicted_rating": 864,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 864,
+        "mismatch_count": 1,
+        "mismatches": {
+          "maia_prob_slope": {
+            "training": 0.0069155097007751465,
+            "inference": 0.006933927536010742,
+            "abs_diff": 1.8417835235595703e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "009bn",
+      "raw_side": "w",
+      "depth_group": "one",
+      "rating": 596,
+      "cached": {
+        "predicted_rating": 730,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 730,
+        "mismatch_count": 13,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.9737811088562012,
+            "inference": 0.9739274978637695,
+            "abs_diff": 0.00014638900756835938
+          },
+          "maia_prob_1900": {
+            "training": 0.9584660530090332,
+            "inference": 0.9578396081924438,
+            "abs_diff": 0.0006264448165893555
+          },
+          "maia_prob_slope": {
+            "training": -0.015315055847167969,
+            "inference": -0.016087889671325684,
+            "abs_diff": 0.0007728338241577148
+          },
+          "maia_entropy_1900": {
+            "training": 0.19667690992355347,
+            "inference": 0.19899693131446838,
+            "abs_diff": 0.002320021390914917
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.9584660530090332,
+            "inference": 0.9578396081924438,
+            "abs_diff": 0.0006264448165893555
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.0335746593773365,
+            "inference": 0.03408109396696091,
+            "abs_diff": 0.0005064345896244049
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.9248914122581482,
+            "inference": 0.9237585067749023,
+            "abs_diff": 0.0011329054832458496
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.01132422685623169,
+            "inference": 0.010737955570220947,
+            "abs_diff": 0.0005862712860107422
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.9584660530090332,
+            "inference": 0.9578396081924438,
+            "abs_diff": 0.0006264448165893555
+          },
+          "maia_log_prob_1900": {
+            "training": -0.0424211360514164,
+            "inference": -0.04307493939995766,
+            "abs_diff": 0.0006538033485412598
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.9584660530090332,
+            "inference": 0.9578396081924438,
+            "abs_diff": 0.0006264448165893555
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.0424211360514164,
+            "inference": -0.04307493939995766,
+            "abs_diff": 0.0006538033485412598
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.9584660530090332,
+            "inference": 0.9578396081924438,
+            "abs_diff": 0.0006264448165893555
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00Bm8",
+      "raw_side": "w",
+      "depth_group": "one",
+      "rating": 1087,
+      "cached": {
+        "predicted_rating": 920,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 920,
+        "mismatch_count": 4,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.8677921891212463,
+            "inference": 0.867655336856842,
+            "abs_diff": 0.00013685226440429688
+          },
+          "maia_prob_slope": {
+            "training": -0.006208837032318115,
+            "inference": -0.006087779998779297,
+            "abs_diff": 0.00012105703353881836
+          },
+          "maia_entropy_1900": {
+            "training": 0.6629033088684082,
+            "inference": 0.6630008220672607,
+            "abs_diff": 9.751319885253906e-05
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.9005683064460754,
+            "inference": 0.9012171030044556,
+            "abs_diff": 0.000648796558380127
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00X5a",
+      "raw_side": "w",
+      "depth_group": "one",
+      "rating": 1347,
+      "cached": {
+        "predicted_rating": 1045,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1044,
+        "mismatch_count": 5,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.618064820766449,
+            "inference": 0.6217348575592041,
+            "abs_diff": 0.003670036792755127
+          },
+          "maia_prob_mean": {
+            "training": 0.6342888474464417,
+            "inference": 0.6350061893463135,
+            "abs_diff": 0.0007173418998718262
+          },
+          "maia_prob_slope": {
+            "training": 0.04544633626937866,
+            "inference": 0.045501112937927246,
+            "abs_diff": 5.4776668548583984e-05
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.5556144714355469,
+            "inference": 0.554973304271698,
+            "abs_diff": 0.000641167163848877
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.0862085223197937,
+            "inference": 0.08684813976287842,
+            "abs_diff": 0.0006396174430847168
+          }
+        }
+      },
+      "live_minus_cached_elo": -1
+    },
+    {
+      "puzzle_id": "00f0m",
+      "raw_side": "w",
+      "depth_group": "one",
+      "rating": 638,
+      "cached": {
+        "predicted_rating": 679,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 681,
+        "mismatch_count": 12,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.7910646796226501,
+            "inference": 0.7928715348243713,
+            "abs_diff": 0.0018068552017211914
+          },
+          "maia_prob_1500": {
+            "training": 0.8181325197219849,
+            "inference": 0.8193163871765137,
+            "abs_diff": 0.0011838674545288086
+          },
+          "maia_prob_mean": {
+            "training": 0.8134218454360962,
+            "inference": 0.8140555024147034,
+            "abs_diff": 0.0006336569786071777
+          },
+          "maia_prob_slope": {
+            "training": 0.09968841075897217,
+            "inference": 0.09964805841445923,
+            "abs_diff": 4.035234451293945e-05
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.8181325197219849,
+            "inference": 0.8193163871765137,
+            "abs_diff": 0.0011838674545288086
+          },
+          "maia_entropy_1500": {
+            "training": 0.880344033241272,
+            "inference": 0.8758285045623779,
+            "abs_diff": 0.004515528678894043
+          },
+          "maia_entropy_1900": {
+            "training": 0.7063556909561157,
+            "inference": 0.7061559557914734,
+            "abs_diff": 0.00019973516464233398
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.11799383163452148,
+            "inference": -0.11796236038208008,
+            "abs_diff": 3.147125244140625e-05
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.8181325197219849,
+            "inference": 0.8193163871765137,
+            "abs_diff": 0.0011838674545288086
+          },
+          "maia_min_prob_1500": {
+            "training": 0.8181325197219849,
+            "inference": 0.8193163871765137,
+            "abs_diff": 0.0011838674545288086
+          },
+          "maia_log_prob_1900": {
+            "training": -0.1524531990289688,
+            "inference": -0.1524168998003006,
+            "abs_diff": 3.629922866821289e-05
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.1524531990289688,
+            "inference": -0.1524168998003006,
+            "abs_diff": 3.629922866821289e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 2
+    },
+    {
+      "puzzle_id": "000Pw",
+      "raw_side": "w",
+      "depth_group": "two",
+      "rating": 1514,
+      "cached": {
+        "predicted_rating": 1150,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1150,
+        "mismatch_count": 5,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.7601750493049622,
+            "inference": 0.7600798010826111,
+            "abs_diff": 9.524822235107422e-05
+          },
+          "maia_entropy_1500": {
+            "training": 0.8272404670715332,
+            "inference": 0.8274428844451904,
+            "abs_diff": 0.00020241737365722656
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.11013111472129822,
+            "inference": 0.11007396876811981,
+            "abs_diff": 5.714595317840576e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.0693439245223999,
+            "inference": 0.06939518451690674,
+            "abs_diff": 5.125999450683594e-05
+          },
+          "maia_p3_slope": {
+            "training": 0.0075144171714782715,
+            "inference": 0.00750046968460083,
+            "abs_diff": 1.3947486877441406e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "0071K",
+      "raw_side": "w",
+      "depth_group": "two",
+      "rating": 1162,
+      "cached": {
+        "predicted_rating": 1331,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1331,
+        "mismatch_count": 2,
+        "mismatches": {
+          "opp_p2_entropy_1900": {
+            "training": 0.8149760365486145,
+            "inference": 0.8147860765457153,
+            "abs_diff": 0.00018996000289916992
+          },
+          "maia_calc_burden_1900": {
+            "training": 0.7523830533027649,
+            "inference": 0.7522048354148865,
+            "abs_diff": 0.00017821788787841797
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "008qL",
+      "raw_side": "w",
+      "depth_group": "two",
+      "rating": 1837,
+      "cached": {
+        "predicted_rating": 2052,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 2056,
+        "mismatch_count": 27,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.06298356503248215,
+            "inference": 0.06255537271499634,
+            "abs_diff": 0.0004281923174858093
+          },
+          "maia_prob_1300": {
+            "training": 0.06571650505065918,
+            "inference": 0.0653911679983139,
+            "abs_diff": 0.0003253370523452759
+          },
+          "maia_prob_1500": {
+            "training": 0.07452964037656784,
+            "inference": 0.07415223121643066,
+            "abs_diff": 0.0003774091601371765
+          },
+          "maia_prob_1700": {
+            "training": 0.08953464776277542,
+            "inference": 0.08912169188261032,
+            "abs_diff": 0.0004129558801651001
+          },
+          "maia_prob_1900": {
+            "training": 0.10615045577287674,
+            "inference": 0.10571557283401489,
+            "abs_diff": 0.0004348829388618469
+          },
+          "maia_prob_mean": {
+            "training": 0.07978296279907227,
+            "inference": 0.07938721030950546,
+            "abs_diff": 0.000395752489566803
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.6143543720245361,
+            "inference": 0.6160374283790588,
+            "abs_diff": 0.001683056354522705
+          },
+          "maia_prob_ratio_1500": {
+            "training": 0.12131376564502716,
+            "inference": 0.12036968767642975,
+            "abs_diff": 0.0009440779685974121
+          },
+          "maia_entropy_1500": {
+            "training": 1.2756839990615845,
+            "inference": 1.2724785804748535,
+            "abs_diff": 0.003205418586730957
+          },
+          "maia_entropy_1900": {
+            "training": 1.348116159439087,
+            "inference": 1.3455612659454346,
+            "abs_diff": 0.0025548934936523438
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.837340772151947,
+            "inference": 0.8369973301887512,
+            "abs_diff": 0.0003434419631958008
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.7410576343536377,
+            "inference": 0.74198317527771,
+            "abs_diff": 0.0009255409240722656
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.5143904089927673,
+            "inference": 0.5163008570671082,
+            "abs_diff": 0.0019104480743408203
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.2731906771659851,
+            "inference": 0.2720714509487152,
+            "abs_diff": 0.0011192262172698975
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.24119973182678223,
+            "inference": 0.24422940611839294,
+            "abs_diff": 0.0030296742916107178
+          },
+          "maia_prob_ratio_1900": {
+            "training": 0.20636165142059326,
+            "inference": 0.2047557532787323,
+            "abs_diff": 0.001605898141860962
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.04425085335969925,
+            "inference": 0.04370449110865593,
+            "abs_diff": 0.0005463622510433197
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.06189960241317749,
+            "inference": 0.06201108172535896,
+            "abs_diff": 0.00011147931218147278
+          },
+          "maia_blitz_trap_gap_1900": {
+            "training": 0.7462661266326904,
+            "inference": 0.7493471503257751,
+            "abs_diff": 0.003081023693084717
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.06240670755505562,
+            "inference": 0.06206522136926651,
+            "abs_diff": 0.0003414861857891083
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.0949234664440155,
+            "inference": 0.09453392773866653,
+            "abs_diff": 0.0003895387053489685
+          },
+          "maia_min_prob_1500": {
+            "training": 0.07452964037656784,
+            "inference": 0.07415223121643066,
+            "abs_diff": 0.0003774091601371765
+          },
+          "maia_log_prob_1900": {
+            "training": -2.2428977489471436,
+            "inference": -2.2470030784606934,
+            "abs_diff": 0.004105329513549805
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.0949234664440155,
+            "inference": 0.09453392773866653,
+            "abs_diff": 0.0003895387053489685
+          },
+          "maia_full_chain_log_1900": {
+            "training": -2.354684352874756,
+            "inference": -2.3587965965270996,
+            "abs_diff": 0.00411224365234375
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.10615045577287674,
+            "inference": 0.10571557283401489,
+            "abs_diff": 0.0004348829388618469
+          },
+          "maia_trap_severity_1900": {
+            "training": 0.7462661266326904,
+            "inference": 0.7493471503257751,
+            "abs_diff": 0.003081023693084717
+          }
+        }
+      },
+      "live_minus_cached_elo": 4
+    },
+    {
+      "puzzle_id": "00B7G",
+      "raw_side": "w",
+      "depth_group": "two",
+      "rating": 1666,
+      "cached": {
+        "predicted_rating": 1700,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1698,
+        "mismatch_count": 18,
+        "mismatches": {
+          "maia_prob_1900": {
+            "training": 0.24882808327674866,
+            "inference": 0.24591699242591858,
+            "abs_diff": 0.002911090850830078
+          },
+          "maia_prob_mean": {
+            "training": 0.19111624360084534,
+            "inference": 0.1905311942100525,
+            "abs_diff": 0.0005850493907928467
+          },
+          "maia_prob_slope": {
+            "training": 0.10818807780742645,
+            "inference": 0.10528269410133362,
+            "abs_diff": 0.0029053837060928345
+          },
+          "maia_entropy_1500": {
+            "training": 0.7855218648910522,
+            "inference": 0.7857993841171265,
+            "abs_diff": 0.00027751922607421875
+          },
+          "maia_entropy_1900": {
+            "training": 0.6964535713195801,
+            "inference": 0.6937942504882812,
+            "abs_diff": 0.002659320831298828
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.7313463687896729,
+            "inference": 0.734172523021698,
+            "abs_diff": 0.0028261542320251465
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.24882808327674866,
+            "inference": 0.24591699242591858,
+            "abs_diff": 0.002911090850830078
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.4825182855129242,
+            "inference": 0.4882555305957794,
+            "abs_diff": 0.005737245082855225
+          },
+          "maia_prob_ratio_1900": {
+            "training": 0.34023287892341614,
+            "inference": 0.3349580466747284,
+            "abs_diff": 0.005274832248687744
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.1438538134098053,
+            "inference": -0.1467721164226532,
+            "abs_diff": 0.0029183030128479004
+          },
+          "opp_p2_entropy_1900": {
+            "training": 1.09890878200531,
+            "inference": 1.0985053777694702,
+            "abs_diff": 0.00040340423583984375
+          },
+          "opp_p2_top1_prob_1900": {
+            "training": 0.7462255954742432,
+            "inference": 0.7464563846588135,
+            "abs_diff": 0.0002307891845703125
+          },
+          "opp_p2_sol_prob_1900": {
+            "training": 0.047704607248306274,
+            "inference": 0.04734800383448601,
+            "abs_diff": 0.0003566034138202667
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.248790442943573,
+            "inference": 0.2458798736333847,
+            "abs_diff": 0.0029105693101882935
+          },
+          "maia_log_prob_1900": {
+            "training": -1.3909929990768433,
+            "inference": -1.4027612209320068,
+            "abs_diff": 0.011768221855163574
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.248790442943573,
+            "inference": 0.2458798736333847,
+            "abs_diff": 0.0029105693101882935
+          },
+          "maia_full_chain_log_1900": {
+            "training": -1.3911442756652832,
+            "inference": -1.4029121398925781,
+            "abs_diff": 0.011767864227294922
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.24882808327674866,
+            "inference": 0.24591699242591858,
+            "abs_diff": 0.002911090850830078
+          }
+        }
+      },
+      "live_minus_cached_elo": -2
+    },
+    {
+      "puzzle_id": "00F2o",
+      "raw_side": "w",
+      "depth_group": "two",
+      "rating": 978,
+      "cached": {
+        "predicted_rating": 906,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 906,
+        "mismatch_count": 4,
+        "mismatches": {
+          "maia_prob_1700": {
+            "training": 0.9691268801689148,
+            "inference": 0.968960165977478,
+            "abs_diff": 0.00016671419143676758
+          },
+          "maia_prob_slope": {
+            "training": 0.09067970514297485,
+            "inference": 0.09065485000610352,
+            "abs_diff": 2.485513687133789e-05
+          },
+          "maia_entropy_1900": {
+            "training": 0.14629924297332764,
+            "inference": 0.14625078439712524,
+            "abs_diff": 4.845857620239258e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.00785362720489502,
+            "inference": 0.007876992225646973,
+            "abs_diff": 2.3365020751953125e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "000h0",
+      "raw_side": "w",
+      "depth_group": "three_plus",
+      "rating": 2046,
+      "cached": {
+        "predicted_rating": 1828,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1828,
+        "mismatch_count": 10,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.6099480986595154,
+            "inference": 0.6098566651344299,
+            "abs_diff": 9.143352508544922e-05
+          },
+          "maia_prob_1500": {
+            "training": 0.6672129034996033,
+            "inference": 0.6666433811187744,
+            "abs_diff": 0.0005695223808288574
+          },
+          "maia_prob_mean": {
+            "training": 0.6524345874786377,
+            "inference": 0.6522932052612305,
+            "abs_diff": 0.00014138221740722656
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.6672129034996033,
+            "inference": 0.6666433811187744,
+            "abs_diff": 0.0005695223808288574
+          },
+          "maia_entropy_1500": {
+            "training": 1.468239188194275,
+            "inference": 1.469238042831421,
+            "abs_diff": 0.000998854637145996
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.9096124768257141,
+            "inference": 0.9099656939506531,
+            "abs_diff": 0.00035321712493896484
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.41784319281578064,
+            "inference": 0.4179186224937439,
+            "abs_diff": 7.542967796325684e-05
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.6028058528900146,
+            "inference": 0.6022843718528748,
+            "abs_diff": 0.0005214810371398926
+          },
+          "maia_min_prob_1500": {
+            "training": 0.6672129034996033,
+            "inference": 0.6666433811187744,
+            "abs_diff": 0.0005695223808288574
+          },
+          "maia_p3_slope": {
+            "training": -0.03341257572174072,
+            "inference": -0.033766984939575195,
+            "abs_diff": 0.00035440921783447266
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "004Op",
+      "raw_side": "w",
+      "depth_group": "three_plus",
+      "rating": 2204,
+      "cached": {
+        "predicted_rating": 2305,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 2301,
+        "mismatch_count": 27,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.013573769479990005,
+            "inference": 0.013714814558625221,
+            "abs_diff": 0.00014104507863521576
+          },
+          "maia_prob_1500": {
+            "training": 0.007738448679447174,
+            "inference": 0.0077510098926723,
+            "abs_diff": 1.2561213225126266e-05
+          },
+          "maia_prob_1900": {
+            "training": 0.0044945585541427135,
+            "inference": 0.00452914135530591,
+            "abs_diff": 3.4582801163196564e-05
+          },
+          "maia_prob_mean": {
+            "training": 0.00842470582574606,
+            "inference": 0.008462782017886639,
+            "abs_diff": 3.8076192140579224e-05
+          },
+          "maia_prob_slope": {
+            "training": -0.009079210460186005,
+            "inference": -0.009185673668980598,
+            "abs_diff": 0.00010646320879459381
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.429158478975296,
+            "inference": 0.42650994658470154,
+            "abs_diff": 0.0026485323905944824
+          },
+          "maia_prob_ratio_1500": {
+            "training": 0.018031680956482887,
+            "inference": 0.018173104152083397,
+            "abs_diff": 0.00014142319560050964
+          },
+          "maia_entropy_1500": {
+            "training": 2.033923625946045,
+            "inference": 2.037184000015259,
+            "abs_diff": 0.003260374069213867
+          },
+          "maia_entropy_1900": {
+            "training": 1.6580394506454468,
+            "inference": 1.6584525108337402,
+            "abs_diff": 0.00041306018829345703
+          },
+          "maia_p3_entropy_1500": {
+            "training": 1.1147069931030273,
+            "inference": 1.1145646572113037,
+            "abs_diff": 0.0001423358917236328
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.5444316864013672,
+            "inference": 0.5443512797355652,
+            "abs_diff": 8.040666580200195e-05
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.21154338121414185,
+            "inference": 0.21151213347911835,
+            "abs_diff": 3.1247735023498535e-05
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.33288830518722534,
+            "inference": 0.33283913135528564,
+            "abs_diff": 4.9173831939697266e-05
+          },
+          "maia_move_rank_1900": {
+            "training": 16.0,
+            "inference": 15.0,
+            "abs_diff": 1.0
+          },
+          "maia_prob_ratio_1900": {
+            "training": 0.008255505003035069,
+            "inference": 0.00832025520503521,
+            "abs_diff": 6.475020200014114e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.004167084116488695,
+            "inference": 0.004201667383313179,
+            "abs_diff": 3.458326682448387e-05
+          },
+          "opp_p2_entropy_1900": {
+            "training": 1.7404669523239136,
+            "inference": 1.7378873825073242,
+            "abs_diff": 0.0025795698165893555
+          },
+          "opp_p2_top1_prob_1900": {
+            "training": 0.4125250577926636,
+            "inference": 0.4144013822078705,
+            "abs_diff": 0.0018763244152069092
+          },
+          "opp_p2_sol_prob_1900": {
+            "training": 0.4125250577926636,
+            "inference": 0.4144013822078705,
+            "abs_diff": 0.0018763244152069092
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.003319975221529603,
+            "inference": 0.003345568897202611,
+            "abs_diff": 2.5593675673007965e-05
+          },
+          "maia_min_prob_1500": {
+            "training": 0.007738448679447174,
+            "inference": 0.0077510098926723,
+            "abs_diff": 1.2561213225126266e-05
+          },
+          "maia_log_prob_1900": {
+            "training": -5.404887676239014,
+            "inference": -5.397222995758057,
+            "abs_diff": 0.007664680480957031
+          },
+          "maia_p3_slope": {
+            "training": 0.11208075284957886,
+            "inference": 0.11212539672851562,
+            "abs_diff": 4.464387893676758e-05
+          },
+          "maia_full_chain_log_1900": {
+            "training": -10.312148094177246,
+            "inference": -10.304586410522461,
+            "abs_diff": 0.007561683654785156
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.0044945585541427135,
+            "inference": 0.00452914135530591,
+            "abs_diff": 3.4582801163196564e-05
+          },
+          "maia_rank_sum_1900": {
+            "training": 22.0,
+            "inference": 21.0,
+            "abs_diff": 1.0
+          },
+          "maia_calc_burden_1900": {
+            "training": 1.0224807262420654,
+            "inference": 1.0177044868469238,
+            "abs_diff": 0.0047762393951416016
+          }
+        }
+      },
+      "live_minus_cached_elo": -4
+    },
+    {
+      "puzzle_id": "006E1",
+      "raw_side": "w",
+      "depth_group": "three_plus",
+      "rating": 1543,
+      "cached": {
+        "predicted_rating": 1895,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1896,
+        "mismatch_count": 19,
+        "mismatches": {
+          "maia_prob_1500": {
+            "training": 0.4178699553012848,
+            "inference": 0.4171832501888275,
+            "abs_diff": 0.0006867051124572754
+          },
+          "maia_prob_1700": {
+            "training": 0.40635257959365845,
+            "inference": 0.40549421310424805,
+            "abs_diff": 0.0008583664894104004
+          },
+          "maia_prob_mean": {
+            "training": 0.4217391908168793,
+            "inference": 0.4214134216308594,
+            "abs_diff": 0.00032576918601989746
+          },
+          "maia_prob_slope": {
+            "training": 0.0015623867511749268,
+            "inference": 0.0015507340431213379,
+            "abs_diff": 1.1652708053588867e-05
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.4178699553012848,
+            "inference": 0.4171832501888275,
+            "abs_diff": 0.0006867051124572754
+          },
+          "maia_entropy_1500": {
+            "training": 1.7365450859069824,
+            "inference": 1.7363241910934448,
+            "abs_diff": 0.00022089481353759766
+          },
+          "maia_entropy_1900": {
+            "training": 1.6650564670562744,
+            "inference": 1.665339708328247,
+            "abs_diff": 0.00028324127197265625
+          },
+          "maia_p3_prob_1900": {
+            "training": 0.20096878707408905,
+            "inference": 0.20132489502429962,
+            "abs_diff": 0.0003561079502105713
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.404953271150589,
+            "inference": 0.4054320752620697,
+            "abs_diff": 0.0004788041114807129
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.4252312481403351,
+            "inference": 0.4233207702636719,
+            "abs_diff": 0.001910477876663208
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.0033320188522338867,
+            "inference": 0.005213052034378052,
+            "abs_diff": 0.001881033182144165
+          },
+          "maia_p5_prob_1500": {
+            "training": 0.17839118838310242,
+            "inference": 0.17820826172828674,
+            "abs_diff": 0.00018292665481567383
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.09948455542325974,
+            "inference": 0.09932103008031845,
+            "abs_diff": 0.00016352534294128418
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.08612783998250961,
+            "inference": 0.08627452701330185,
+            "abs_diff": 0.00014668703079223633
+          },
+          "maia_p3_log_prob_1900": {
+            "training": -1.6046056747436523,
+            "inference": -1.6028352975845337,
+            "abs_diff": 0.0017703771591186523
+          },
+          "maia_p3_slope": {
+            "training": -0.06580348312854767,
+            "inference": -0.06545056402683258,
+            "abs_diff": 0.0003529191017150879
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.019276268780231476,
+            "inference": 0.01930909976363182,
+            "abs_diff": 3.283098340034485e-05
+          },
+          "maia_full_chain_log_1900": {
+            "training": -3.948880672454834,
+            "inference": -3.947178840637207,
+            "abs_diff": 0.0017018318176269531
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.20096878707408905,
+            "inference": 0.20132489502429962,
+            "abs_diff": 0.0003561079502105713
+          }
+        }
+      },
+      "live_minus_cached_elo": 1
+    },
+    {
+      "puzzle_id": "00Bg0",
+      "raw_side": "w",
+      "depth_group": "three_plus",
+      "rating": 1653,
+      "cached": {
+        "predicted_rating": 1326,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1326,
+        "mismatch_count": 4,
+        "mismatches": {
+          "maia_prob_1700": {
+            "training": 0.4675498306751251,
+            "inference": 0.4679495692253113,
+            "abs_diff": 0.0003997385501861572
+          },
+          "maia_prob_mean": {
+            "training": 0.46420198678970337,
+            "inference": 0.46429339051246643,
+            "abs_diff": 9.140372276306152e-05
+          },
+          "maia_entropy_1500": {
+            "training": 1.4238193035125732,
+            "inference": 1.423488736152649,
+            "abs_diff": 0.0003305673599243164
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.1392858624458313,
+            "inference": -0.13923466205596924,
+            "abs_diff": 5.120038986206055e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00GWg",
+      "raw_side": "w",
+      "depth_group": "three_plus",
+      "rating": 2066,
+      "cached": {
+        "predicted_rating": 2017,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 2013,
+        "mismatch_count": 25,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.7112900018692017,
+            "inference": 0.7097959518432617,
+            "abs_diff": 0.0014940500259399414
+          },
+          "maia_prob_1300": {
+            "training": 0.7550100088119507,
+            "inference": 0.7551171779632568,
+            "abs_diff": 0.00010716915130615234
+          },
+          "maia_prob_1500": {
+            "training": 0.7931652665138245,
+            "inference": 0.7905802726745605,
+            "abs_diff": 0.002584993839263916
+          },
+          "maia_prob_1900": {
+            "training": 0.8221518993377686,
+            "inference": 0.821861743927002,
+            "abs_diff": 0.00029015541076660156
+          },
+          "maia_prob_mean": {
+            "training": 0.778495192527771,
+            "inference": 0.7776380777359009,
+            "abs_diff": 0.0008571147918701172
+          },
+          "maia_prob_slope": {
+            "training": 0.1108618974685669,
+            "inference": 0.11206579208374023,
+            "abs_diff": 0.0012038946151733398
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.7931652665138245,
+            "inference": 0.7905802726745605,
+            "abs_diff": 0.002584993839263916
+          },
+          "maia_entropy_1500": {
+            "training": 0.9704381227493286,
+            "inference": 0.9796793460845947,
+            "abs_diff": 0.009241223335266113
+          },
+          "maia_entropy_1900": {
+            "training": 0.8385128974914551,
+            "inference": 0.8393619656562805,
+            "abs_diff": 0.0008490681648254395
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.28372177481651306,
+            "inference": 0.28332042694091797,
+            "abs_diff": 0.0004013478755950928
+          },
+          "maia_p3_prob_1900": {
+            "training": 0.17994187772274017,
+            "inference": 0.17879129946231842,
+            "abs_diff": 0.001150578260421753
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.8221518993377686,
+            "inference": 0.821861743927002,
+            "abs_diff": 0.00029015541076660156
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.048230309039354324,
+            "inference": 0.04821328818798065,
+            "abs_diff": 1.7020851373672485e-05
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.7739216089248657,
+            "inference": 0.7736484408378601,
+            "abs_diff": 0.00027316808700561523
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.8728562593460083,
+            "inference": 0.8726337552070618,
+            "abs_diff": 0.0002225041389465332
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.050704360008239746,
+            "inference": -0.050772011280059814,
+            "abs_diff": 6.765127182006836e-05
+          },
+          "opp_p2_entropy_1900": {
+            "training": 0.10149276256561279,
+            "inference": 0.10130719095468521,
+            "abs_diff": 0.0001855716109275818
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.18350209295749664,
+            "inference": 0.18290361762046814,
+            "abs_diff": 0.0005984753370285034
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.1479395627975464,
+            "inference": 0.14694173634052277,
+            "abs_diff": 0.0009978264570236206
+          },
+          "maia_log_prob_1900": {
+            "training": -0.1958301067352295,
+            "inference": -0.19618308544158936,
+            "abs_diff": 0.0003529787063598633
+          },
+          "maia_p3_log_prob_1900": {
+            "training": -1.7151213884353638,
+            "inference": -1.7215360403060913,
+            "abs_diff": 0.006414651870727539
+          },
+          "maia_p3_slope": {
+            "training": -0.10377989709377289,
+            "inference": -0.10452912747859955,
+            "abs_diff": 0.0007492303848266602
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.0609438456594944,
+            "inference": 0.0605313740670681,
+            "abs_diff": 0.00041247159242630005
+          },
+          "maia_full_chain_log_1900": {
+            "training": -2.797802448272705,
+            "inference": -2.804593563079834,
+            "abs_diff": 0.006791114807128906
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.17994187772274017,
+            "inference": 0.17879129946231842,
+            "abs_diff": 0.001150578260421753
+          }
+        }
+      },
+      "live_minus_cached_elo": -4
+    },
+    {
+      "puzzle_id": "0082f",
+      "raw_side": "b",
+      "depth_group": "one",
+      "rating": 864,
+      "cached": {
+        "predicted_rating": 927,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 927,
+        "mismatch_count": 8,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.8834003210067749,
+            "inference": 0.8832751512527466,
+            "abs_diff": 0.0001251697540283203
+          },
+          "maia_prob_1300": {
+            "training": 0.9049827456474304,
+            "inference": 0.9047926664352417,
+            "abs_diff": 0.0001900792121887207
+          },
+          "maia_prob_1500": {
+            "training": 0.9227789640426636,
+            "inference": 0.922632098197937,
+            "abs_diff": 0.0001468658447265625
+          },
+          "maia_prob_slope": {
+            "training": 0.06352877616882324,
+            "inference": 0.06365489959716797,
+            "abs_diff": 0.00012612342834472656
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.9227789640426636,
+            "inference": 0.922632098197937,
+            "abs_diff": 0.0001468658447265625
+          },
+          "maia_entropy_1500": {
+            "training": 0.40394657850265503,
+            "inference": 0.4043618142604828,
+            "abs_diff": 0.0004152357578277588
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.9227789640426636,
+            "inference": 0.922632098197937,
+            "abs_diff": 0.0001468658447265625
+          },
+          "maia_min_prob_1500": {
+            "training": 0.9227789640426636,
+            "inference": 0.922632098197937,
+            "abs_diff": 0.0001468658447265625
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00GY4",
+      "raw_side": "b",
+      "depth_group": "one",
+      "rating": 1215,
+      "cached": {
+        "predicted_rating": 1279,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1279,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00JO7",
+      "raw_side": "b",
+      "depth_group": "one",
+      "rating": 986,
+      "cached": {
+        "predicted_rating": 933,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 933,
+        "mismatch_count": 3,
+        "mismatches": {
+          "maia_entropy_1500": {
+            "training": 0.05423669517040253,
+            "inference": 0.05425803363323212,
+            "abs_diff": 2.1338462829589844e-05
+          },
+          "maia_entropy_1900": {
+            "training": 0.05384060740470886,
+            "inference": 0.05389983579516411,
+            "abs_diff": 5.922839045524597e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.005409121513366699,
+            "inference": 0.0054343342781066895,
+            "abs_diff": 2.5212764739990234e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00bnX",
+      "raw_side": "b",
+      "depth_group": "one",
+      "rating": 736,
+      "cached": {
+        "predicted_rating": 825,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 825,
+        "mismatch_count": 7,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.9558939337730408,
+            "inference": 0.9557691216468811,
+            "abs_diff": 0.00012481212615966797
+          },
+          "maia_prob_slope": {
+            "training": 0.021462559700012207,
+            "inference": 0.021639645099639893,
+            "abs_diff": 0.00017708539962768555
+          },
+          "maia_entropy_1900": {
+            "training": 0.14503780007362366,
+            "inference": 0.14477196335792542,
+            "abs_diff": 0.0002658367156982422
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.9679844975471497,
+            "inference": 0.96810382604599,
+            "abs_diff": 0.00011932849884033203
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.00937199592590332,
+            "inference": 0.009304940700531006,
+            "abs_diff": 6.705522537231445e-05
+          },
+          "maia_log_prob_1900": {
+            "training": -0.0229038055986166,
+            "inference": -0.02285032533109188,
+            "abs_diff": 5.348026752471924e-05
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.0229038055986166,
+            "inference": -0.02285032533109188,
+            "abs_diff": 5.348026752471924e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00ggZ",
+      "raw_side": "b",
+      "depth_group": "one",
+      "rating": 780,
+      "cached": {
+        "predicted_rating": 713,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 713,
+        "mismatch_count": 3,
+        "mismatches": {
+          "maia_prob_1700": {
+            "training": 0.9719862937927246,
+            "inference": 0.97214275598526,
+            "abs_diff": 0.0001564621925354004
+          },
+          "maia_entropy_1500": {
+            "training": 0.1634208858013153,
+            "inference": 0.16347908973693848,
+            "abs_diff": 5.8203935623168945e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.007822930812835693,
+            "inference": 0.0078081488609313965,
+            "abs_diff": 1.4781951904296875e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "001kG",
+      "raw_side": "b",
+      "depth_group": "two",
+      "rating": 1941,
+      "cached": {
+        "predicted_rating": 1437,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1438,
+        "mismatch_count": 31,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.2523394823074341,
+            "inference": 0.2502606213092804,
+            "abs_diff": 0.0020788609981536865
+          },
+          "maia_prob_1300": {
+            "training": 0.33299052715301514,
+            "inference": 0.33126476407051086,
+            "abs_diff": 0.0017257630825042725
+          },
+          "maia_prob_1500": {
+            "training": 0.3723095655441284,
+            "inference": 0.3705795705318451,
+            "abs_diff": 0.0017299950122833252
+          },
+          "maia_prob_1700": {
+            "training": 0.40705692768096924,
+            "inference": 0.40719684958457947,
+            "abs_diff": 0.0001399219036102295
+          },
+          "maia_prob_1900": {
+            "training": 0.40327274799346924,
+            "inference": 0.40278947353363037,
+            "abs_diff": 0.0004832744598388672
+          },
+          "maia_prob_mean": {
+            "training": 0.3535938560962677,
+            "inference": 0.3524182438850403,
+            "abs_diff": 0.001175612211227417
+          },
+          "maia_prob_slope": {
+            "training": 0.15093326568603516,
+            "inference": 0.15252885222434998,
+            "abs_diff": 0.0015955865383148193
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.3723095655441284,
+            "inference": 0.3705795705318451,
+            "abs_diff": 0.0017299950122833252
+          },
+          "maia_entropy_1500": {
+            "training": 1.6003559827804565,
+            "inference": 1.6014822721481323,
+            "abs_diff": 0.0011262893676757812
+          },
+          "maia_entropy_1900": {
+            "training": 1.3945456743240356,
+            "inference": 1.3951141834259033,
+            "abs_diff": 0.0005685091018676758
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.92857426404953,
+            "inference": 0.9284664392471313,
+            "abs_diff": 0.00010782480239868164
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.9597764015197754,
+            "inference": 0.9603500962257385,
+            "abs_diff": 0.0005736947059631348
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.25900572538375854,
+            "inference": 0.25590741634368896,
+            "abs_diff": 0.00309830904006958
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.40327274799346924,
+            "inference": 0.40278947353363037,
+            "abs_diff": 0.0004832744598388672
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.3503694534301758,
+            "inference": 0.34994956851005554,
+            "abs_diff": 0.00041988492012023926
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.05290329456329346,
+            "inference": 0.05283990502357483,
+            "abs_diff": 6.338953971862793e-05
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.3601888418197632,
+            "inference": 0.36025479435920715,
+            "abs_diff": 6.595253944396973e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.043083906173706055,
+            "inference": 0.04253467917442322,
+            "abs_diff": 0.0005492269992828369
+          },
+          "opp_p2_entropy_1900": {
+            "training": 1.0396854877471924,
+            "inference": 1.0377817153930664,
+            "abs_diff": 0.0019037723541259766
+          },
+          "opp_p2_top1_prob_1900": {
+            "training": 0.6138197779655457,
+            "inference": 0.6146493554115295,
+            "abs_diff": 0.0008295774459838867
+          },
+          "opp_p2_sol_prob_1900": {
+            "training": 0.22581170499324799,
+            "inference": 0.22611689567565918,
+            "abs_diff": 0.00030519068241119385
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.3573339283466339,
+            "inference": 0.3558861315250397,
+            "abs_diff": 0.0014477968215942383
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.3946022391319275,
+            "inference": 0.3941362500190735,
+            "abs_diff": 0.0004659891128540039
+          },
+          "maia_min_prob_1500": {
+            "training": 0.3723095655441284,
+            "inference": 0.3705795705318451,
+            "abs_diff": 0.0017299950122833252
+          },
+          "maia_log_prob_1900": {
+            "training": -0.9081421494483948,
+            "inference": -0.9093412756919861,
+            "abs_diff": 0.0011991262435913086
+          },
+          "maia_p3_log_prob_1900": {
+            "training": -0.021734848618507385,
+            "inference": -0.021717365831136703,
+            "abs_diff": 1.7482787370681763e-05
+          },
+          "maia_p3_slope": {
+            "training": 0.049925386905670166,
+            "inference": 0.050050318241119385,
+            "abs_diff": 0.00012493133544921875
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.3946022391319275,
+            "inference": 0.3941362500190735,
+            "abs_diff": 0.0004659891128540039
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.929876983165741,
+            "inference": -0.9310586452484131,
+            "abs_diff": 0.0011816620826721191
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.40327274799346924,
+            "inference": 0.40278947353363037,
+            "abs_diff": 0.0004832744598388672
+          },
+          "maia_calc_burden_1900": {
+            "training": 0.8049123287200928,
+            "inference": 0.8031217455863953,
+            "abs_diff": 0.0017905831336975098
+          }
+        }
+      },
+      "live_minus_cached_elo": 1
+    },
+    {
+      "puzzle_id": "004M1",
+      "raw_side": "b",
+      "depth_group": "two",
+      "rating": 2667,
+      "cached": {
+        "predicted_rating": 2255,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 2255,
+        "mismatch_count": 14,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.06067600101232529,
+            "inference": 0.06137648597359657,
+            "abs_diff": 0.000700484961271286
+          },
+          "maia_prob_1900": {
+            "training": 0.047233011573553085,
+            "inference": 0.0472545325756073,
+            "abs_diff": 2.1521002054214478e-05
+          },
+          "maia_prob_mean": {
+            "training": 0.05726764723658562,
+            "inference": 0.05741045996546745,
+            "abs_diff": 0.00014281272888183594
+          },
+          "maia_prob_slope": {
+            "training": -0.03160497918725014,
+            "inference": -0.031575724482536316,
+            "abs_diff": 2.925470471382141e-05
+          },
+          "maia_entropy_1500": {
+            "training": 0.8775248527526855,
+            "inference": 0.8772881031036377,
+            "abs_diff": 0.00023674964904785156
+          },
+          "maia_entropy_1900": {
+            "training": 0.644274890422821,
+            "inference": 0.6432851552963257,
+            "abs_diff": 0.0009897351264953613
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.15172284841537476,
+            "inference": 0.15072008967399597,
+            "abs_diff": 0.0010027587413787842
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.8850929141044617,
+            "inference": 0.8839057683944702,
+            "abs_diff": 0.001187145709991455
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.8570793867111206,
+            "inference": 0.8574699759483337,
+            "abs_diff": 0.00039058923721313477
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.0587824322283268,
+            "inference": 0.058351561427116394,
+            "abs_diff": 0.00043087080121040344
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.7982969284057617,
+            "inference": 0.7991183996200562,
+            "abs_diff": 0.0008214712142944336
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.008042518980801105,
+            "inference": 0.00798976980149746,
+            "abs_diff": 5.274917930364609e-05
+          },
+          "maia_log_prob_1900": {
+            "training": -3.0526621341705322,
+            "inference": -3.0522067546844482,
+            "abs_diff": 0.0004553794860839844
+          },
+          "maia_min_chain_prob_1900": {
+            "training": 0.047233011573553085,
+            "inference": 0.0472545325756073,
+            "abs_diff": 2.1521002054214478e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "004XI",
+      "raw_side": "b",
+      "depth_group": "two",
+      "rating": 982,
+      "cached": {
+        "predicted_rating": 1215,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1225,
+        "mismatch_count": 20,
+        "mismatches": {
+          "maia_prob_1500": {
+            "training": 0.9187366962432861,
+            "inference": 0.9192057251930237,
+            "abs_diff": 0.00046902894973754883
+          },
+          "maia_prob_1700": {
+            "training": 0.9329638481140137,
+            "inference": 0.9319572448730469,
+            "abs_diff": 0.0010066032409667969
+          },
+          "maia_prob_1900": {
+            "training": 0.9353398680686951,
+            "inference": 0.9343861937522888,
+            "abs_diff": 0.00095367431640625
+          },
+          "maia_prob_mean": {
+            "training": 0.9099716544151306,
+            "inference": 0.9096599817276001,
+            "abs_diff": 0.0003116726875305176
+          },
+          "maia_prob_slope": {
+            "training": 0.07466119527816772,
+            "inference": 0.07374578714370728,
+            "abs_diff": 0.0009154081344604492
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.9187366962432861,
+            "inference": 0.9192057251930237,
+            "abs_diff": 0.00046902894973754883
+          },
+          "maia_entropy_1500": {
+            "training": 0.3640076816082001,
+            "inference": 0.36275190114974976,
+            "abs_diff": 0.0012557804584503174
+          },
+          "maia_entropy_1900": {
+            "training": 0.28804951906204224,
+            "inference": 0.29131561517715454,
+            "abs_diff": 0.0032660961151123047
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.767060399055481,
+            "inference": 0.7671843767166138,
+            "abs_diff": 0.0001239776611328125
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.8344416618347168,
+            "inference": 0.8339492082595825,
+            "abs_diff": 0.0004924535751342773
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.9353398680686951,
+            "inference": 0.9343861937522888,
+            "abs_diff": 0.00095367431640625
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.05487031489610672,
+            "inference": 0.055677566677331924,
+            "abs_diff": 0.0008072517812252045
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.880469560623169,
+            "inference": 0.8787086009979248,
+            "abs_diff": 0.0017609596252441406
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.08301949501037598,
+            "inference": 0.08207297325134277,
+            "abs_diff": 0.0009465217590332031
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.70472651720047,
+            "inference": 0.7052002549171448,
+            "abs_diff": 0.0004737377166748047
+          },
+          "maia_chain_prob_1900": {
+            "training": 0.7081104516983032,
+            "inference": 0.7073900103569031,
+            "abs_diff": 0.0007204413414001465
+          },
+          "maia_min_prob_1500": {
+            "training": 0.767060399055481,
+            "inference": 0.7671843767166138,
+            "abs_diff": 0.0001239776611328125
+          },
+          "maia_log_prob_1900": {
+            "training": -0.06684532016515732,
+            "inference": -0.06786544620990753,
+            "abs_diff": 0.0010201260447502136
+          },
+          "maia_full_chain_prob_1900": {
+            "training": 0.7081104516983032,
+            "inference": 0.7073900103569031,
+            "abs_diff": 0.0007204413414001465
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.34515517950057983,
+            "inference": -0.34617310762405396,
+            "abs_diff": 0.001017928123474121
+          }
+        }
+      },
+      "live_minus_cached_elo": 10
+    },
+    {
+      "puzzle_id": "004u0",
+      "raw_side": "b",
+      "depth_group": "two",
+      "rating": 1342,
+      "cached": {
+        "predicted_rating": 1409,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1411,
+        "mismatch_count": 15,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.6302852630615234,
+            "inference": 0.6299753189086914,
+            "abs_diff": 0.00030994415283203125
+          },
+          "maia_prob_1500": {
+            "training": 0.7884353995323181,
+            "inference": 0.7883412837982178,
+            "abs_diff": 9.41157341003418e-05
+          },
+          "maia_prob_mean": {
+            "training": 0.7729561924934387,
+            "inference": 0.7728688716888428,
+            "abs_diff": 8.732080459594727e-05
+          },
+          "maia_prob_slope": {
+            "training": 0.2511911392211914,
+            "inference": 0.25142472982406616,
+            "abs_diff": 0.00023359060287475586
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.7884353995323181,
+            "inference": 0.7883412837982178,
+            "abs_diff": 9.41157341003418e-05
+          },
+          "maia_entropy_1500": {
+            "training": 1.0476164817810059,
+            "inference": 1.0479822158813477,
+            "abs_diff": 0.0003657341003417969
+          },
+          "maia_entropy_1900": {
+            "training": 0.6452528834342957,
+            "inference": 0.6455886363983154,
+            "abs_diff": 0.0003357529640197754
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.9447488188743591,
+            "inference": 0.9448623657226562,
+            "abs_diff": 0.00011354684829711914
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.8602728247642517,
+            "inference": 0.8604130148887634,
+            "abs_diff": 0.00014019012451171875
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.021203577518463135,
+            "inference": 0.02098703384399414,
+            "abs_diff": 0.00021654367446899414
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.7693666219711304,
+            "inference": 0.7692745923995972,
+            "abs_diff": 9.202957153320312e-05
+          },
+          "maia_min_prob_1500": {
+            "training": 0.7884353995323181,
+            "inference": 0.7883412837982178,
+            "abs_diff": 9.41157341003418e-05
+          },
+          "maia_log_prob_1900": {
+            "training": -0.12615704536437988,
+            "inference": -0.12624366581439972,
+            "abs_diff": 8.662045001983643e-05
+          },
+          "maia_p3_slope": {
+            "training": 0.0469660758972168,
+            "inference": 0.04685896635055542,
+            "abs_diff": 0.00010710954666137695
+          },
+          "maia_full_chain_log_1900": {
+            "training": -0.1344766616821289,
+            "inference": -0.13455680012702942,
+            "abs_diff": 8.01384449005127e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": 2
+    },
+    {
+      "puzzle_id": "00Ahb",
+      "raw_side": "b",
+      "depth_group": "two",
+      "rating": 1123,
+      "cached": {
+        "predicted_rating": 1184,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1182,
+        "mismatch_count": 9,
+        "mismatches": {
+          "maia_prob_1300": {
+            "training": 0.5311070084571838,
+            "inference": 0.5316519737243652,
+            "abs_diff": 0.0005449652671813965
+          },
+          "maia_prob_1700": {
+            "training": 0.563591480255127,
+            "inference": 0.565535843372345,
+            "abs_diff": 0.0019443631172180176
+          },
+          "maia_prob_mean": {
+            "training": 0.5448898673057556,
+            "inference": 0.5453923344612122,
+            "abs_diff": 0.000502467155456543
+          },
+          "maia_prob_slope": {
+            "training": 0.06214249134063721,
+            "inference": 0.06218218803405762,
+            "abs_diff": 3.9696693420410156e-05
+          },
+          "maia_entropy_1900": {
+            "training": 1.519209861755371,
+            "inference": 1.519038438796997,
+            "abs_diff": 0.00017142295837402344
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.050537705421447754,
+            "inference": 0.050565510988235474,
+            "abs_diff": 2.7805566787719727e-05
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.621938169002533,
+            "inference": 0.6237015724182129,
+            "abs_diff": 0.0017634034156799316
+          },
+          "maia_p3_log_prob_1900": {
+            "training": -0.0027758823707699776,
+            "inference": -0.0027651835698634386,
+            "abs_diff": 1.0698800906538963e-05
+          },
+          "maia_p3_slope": {
+            "training": 0.011213719844818115,
+            "inference": 0.011227726936340332,
+            "abs_diff": 1.4007091522216797e-05
+          }
+        }
+      },
+      "live_minus_cached_elo": -2
+    },
+    {
+      "puzzle_id": "0018P",
+      "raw_side": "b",
+      "depth_group": "three_plus",
+      "rating": 1906,
+      "cached": {
+        "predicted_rating": 1657,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1666,
+        "mismatch_count": 4,
+        "mismatches": {
+          "maia_p3_prob_1100": {
+            "training": 0.2933430075645447,
+            "inference": 0.2917852997779846,
+            "abs_diff": 0.0015577077865600586
+          },
+          "maia_p3_entropy_1500": {
+            "training": 0.8459814786911011,
+            "inference": 0.8458088636398315,
+            "abs_diff": 0.00017261505126953125
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.07147237658500671,
+            "inference": -0.0714198648929596,
+            "abs_diff": 5.251169204711914e-05
+          },
+          "maia_p3_slope": {
+            "training": -0.13981811702251434,
+            "inference": -0.13825389742851257,
+            "abs_diff": 0.00156421959400177
+          }
+        }
+      },
+      "live_minus_cached_elo": 9
+    },
+    {
+      "puzzle_id": "006fF",
+      "raw_side": "b",
+      "depth_group": "three_plus",
+      "rating": 1688,
+      "cached": {
+        "predicted_rating": 1935,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1935,
+        "mismatch_count": 19,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.27151960134506226,
+            "inference": 0.27185794711112976,
+            "abs_diff": 0.0003383457660675049
+          },
+          "maia_prob_1700": {
+            "training": 0.2612587511539459,
+            "inference": 0.26146140694618225,
+            "abs_diff": 0.00020265579223632812
+          },
+          "maia_prob_1900": {
+            "training": 0.25668102502822876,
+            "inference": 0.2568299472332001,
+            "abs_diff": 0.00014892220497131348
+          },
+          "maia_prob_mean": {
+            "training": 0.264879047870636,
+            "inference": 0.265017032623291,
+            "abs_diff": 0.0001379847526550293
+          },
+          "maia_prob_slope": {
+            "training": -0.014838576316833496,
+            "inference": -0.015027999877929688,
+            "abs_diff": 0.0001894235610961914
+          },
+          "maia_entropy_1900": {
+            "training": 2.373089075088501,
+            "inference": 2.373694658279419,
+            "abs_diff": 0.0006055831909179688
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.011213489808142185,
+            "inference": 0.011102279648184776,
+            "abs_diff": 0.0001112101599574089
+          },
+          "maia_p3_entropy_1500": {
+            "training": 2.486832618713379,
+            "inference": 2.4864978790283203,
+            "abs_diff": 0.00033473968505859375
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.25668102502822876,
+            "inference": 0.2568299472332001,
+            "abs_diff": 0.00014892220497131348
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.1139015182852745,
+            "inference": 0.11396759748458862,
+            "abs_diff": 6.607919931411743e-05
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.14277949929237366,
+            "inference": 0.14286234974861145,
+            "abs_diff": 8.285045623779297e-05
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.11470834910869598,
+            "inference": 0.11460110545158386,
+            "abs_diff": 0.00010724365711212158
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.14196884632110596,
+            "inference": 0.1417403668165207,
+            "abs_diff": 0.0002284795045852661
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.1147121787071228,
+            "inference": 0.11508958041667938,
+            "abs_diff": 0.0003774017095565796
+          },
+          "maia_blitz_trap_gap_1900": {
+            "training": 0.06298711895942688,
+            "inference": 0.06449064612388611,
+            "abs_diff": 0.0015035271644592285
+          },
+          "opp_p2_entropy_1900": {
+            "training": 0.0020948955789208412,
+            "inference": 0.002065665554255247,
+            "abs_diff": 2.92300246655941e-05
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.0029997858218848705,
+            "inference": 0.0029702233150601387,
+            "abs_diff": 2.9562506824731827e-05
+          },
+          "maia_min_prob_1500": {
+            "training": 0.011213489808142185,
+            "inference": 0.011102279648184776,
+            "abs_diff": 0.0001112101599574089
+          },
+          "maia_log_prob_1900": {
+            "training": -1.3599210977554321,
+            "inference": -1.3593411445617676,
+            "abs_diff": 0.0005799531936645508
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "0092V",
+      "raw_side": "b",
+      "depth_group": "three_plus",
+      "rating": 2259,
+      "cached": {
+        "predicted_rating": 1758,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1757,
+        "mismatch_count": 13,
+        "mismatches": {
+          "maia_prob_1500": {
+            "training": 0.23748238384723663,
+            "inference": 0.23762716352939606,
+            "abs_diff": 0.00014477968215942383
+          },
+          "maia_prob_mean": {
+            "training": 0.211991548538208,
+            "inference": 0.2120228409767151,
+            "abs_diff": 3.129243850708008e-05
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.4797275960445404,
+            "inference": 0.48002007603645325,
+            "abs_diff": 0.0002924799919128418
+          },
+          "maia_entropy_1500": {
+            "training": 1.6299480199813843,
+            "inference": 1.6289572715759277,
+            "abs_diff": 0.000990748405456543
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.3841095268726349,
+            "inference": 0.38395723700523376,
+            "abs_diff": 0.00015228986740112305
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.16031989455223083,
+            "inference": 0.160404771566391,
+            "abs_diff": 8.487701416015625e-05
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.14530684053897858,
+            "inference": 0.14538252353668213,
+            "abs_diff": 7.568299770355225e-05
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": 0.04248993098735809,
+            "inference": 0.04241441190242767,
+            "abs_diff": 7.551908493041992e-05
+          },
+          "maia_blitz_trap_gap_1900": {
+            "training": 0.49581700563430786,
+            "inference": 0.49607521295547485,
+            "abs_diff": 0.0002582073211669922
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.12487674504518509,
+            "inference": 0.12495315819978714,
+            "abs_diff": 7.641315460205078e-05
+          },
+          "maia_min_prob_1500": {
+            "training": 0.23748238384723663,
+            "inference": 0.23762716352939606,
+            "abs_diff": 0.00014477968215942383
+          },
+          "maia_p3_slope": {
+            "training": 0.2932972013950348,
+            "inference": 0.29344817996025085,
+            "abs_diff": 0.00015097856521606445
+          },
+          "maia_trap_severity_1900": {
+            "training": 0.49581700563430786,
+            "inference": 0.49607521295547485,
+            "abs_diff": 0.0002582073211669922
+          }
+        }
+      },
+      "live_minus_cached_elo": -1
+    },
+    {
+      "puzzle_id": "00A5m",
+      "raw_side": "b",
+      "depth_group": "three_plus",
+      "rating": 1980,
+      "cached": {
+        "predicted_rating": 2215,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 2215,
+        "mismatch_count": 17,
+        "mismatches": {
+          "maia_prob_1100": {
+            "training": 0.43978437781333923,
+            "inference": 0.4399493634700775,
+            "abs_diff": 0.00016498565673828125
+          },
+          "maia_prob_1500": {
+            "training": 0.5559332966804504,
+            "inference": 0.5557170510292053,
+            "abs_diff": 0.0002162456512451172
+          },
+          "maia_prob_1700": {
+            "training": 0.5809097290039062,
+            "inference": 0.5828104615211487,
+            "abs_diff": 0.0019007325172424316
+          },
+          "maia_prob_mean": {
+            "training": 0.5336584448814392,
+            "inference": 0.5340291857719421,
+            "abs_diff": 0.0003707408905029297
+          },
+          "maia_prob_slope": {
+            "training": 0.1501084268093109,
+            "inference": 0.14997103810310364,
+            "abs_diff": 0.0001373887062072754
+          },
+          "maia_top1_prob_1500": {
+            "training": 0.5559332966804504,
+            "inference": 0.5557170510292053,
+            "abs_diff": 0.0002162456512451172
+          },
+          "maia_entropy_1500": {
+            "training": 1.4796626567840576,
+            "inference": 1.480355978012085,
+            "abs_diff": 0.0006933212280273438
+          },
+          "maia_entropy_1900": {
+            "training": 1.3525499105453491,
+            "inference": 1.3523738384246826,
+            "abs_diff": 0.0001760721206665039
+          },
+          "maia_blitz_prob_1500": {
+            "training": 0.623339056968689,
+            "inference": 0.6241673231124878,
+            "abs_diff": 0.0008282661437988281
+          },
+          "maia_blitz_prob_1900": {
+            "training": 0.6955943703651428,
+            "inference": 0.693940281867981,
+            "abs_diff": 0.0016540884971618652
+          },
+          "maia_rapid_minus_blitz_1900": {
+            "training": -0.10570156574249268,
+            "inference": -0.1040198802947998,
+            "abs_diff": 0.001681685447692871
+          },
+          "opp_p2_entropy_1900": {
+            "training": 0.4996320605278015,
+            "inference": 0.49994581937789917,
+            "abs_diff": 0.00031375885009765625
+          },
+          "opp_p2_sol_prob_1900": {
+            "training": 0.015476400963962078,
+            "inference": 0.015596242621541023,
+            "abs_diff": 0.00011984165757894516
+          },
+          "maia_p5_prob_1500": {
+            "training": 0.5736460089683533,
+            "inference": 0.5748000741004944,
+            "abs_diff": 0.0011540651321411133
+          },
+          "maia_chain_prob_1500": {
+            "training": 0.33891668915748596,
+            "inference": 0.3387848734855652,
+            "abs_diff": 0.00013181567192077637
+          },
+          "maia_min_prob_1500": {
+            "training": 0.5559332966804504,
+            "inference": 0.5557170510292053,
+            "abs_diff": 0.0002162456512451172
+          },
+          "maia_calc_burden_1900": {
+            "training": 0.4918995499610901,
+            "inference": 0.4921485483646393,
+            "abs_diff": 0.00024899840354919434
+          }
+        }
+      },
+      "live_minus_cached_elo": 0
+    },
+    {
+      "puzzle_id": "00DII",
+      "raw_side": "b",
+      "depth_group": "three_plus",
+      "rating": 1692,
+      "cached": {
+        "predicted_rating": 1613,
+        "mismatch_count": 0,
+        "mismatches": {}
+      },
+      "live": {
+        "predicted_rating": 1616,
+        "mismatch_count": 18,
+        "mismatches": {
+          "maia_top1_prob_1500": {
+            "training": 0.32404032349586487,
+            "inference": 0.32492759823799133,
+            "abs_diff": 0.0008872747421264648
+          },
+          "maia_entropy_1500": {
+            "training": 1.8456834554672241,
+            "inference": 1.8454062938690186,
+            "abs_diff": 0.0002771615982055664
+          },
+          "maia_entropy_1900": {
+            "training": 1.7251063585281372,
+            "inference": 1.724437952041626,
+            "abs_diff": 0.0006684064865112305
+          },
+          "maia_p3_prob_1100": {
+            "training": 0.16347256302833557,
+            "inference": 0.16284015774726868,
+            "abs_diff": 0.0006324052810668945
+          },
+          "maia_p3_prob_1500": {
+            "training": 0.20401984453201294,
+            "inference": 0.2039351761341095,
+            "abs_diff": 8.466839790344238e-05
+          },
+          "maia_p3_prob_1900": {
+            "training": 0.21600957214832306,
+            "inference": 0.21543766558170319,
+            "abs_diff": 0.000571906566619873
+          },
+          "maia_p3_entropy_1500": {
+            "training": 1.708745002746582,
+            "inference": 1.7094032764434814,
+            "abs_diff": 0.0006582736968994141
+          },
+          "maia_top1_prob_1900": {
+            "training": 0.36064261198043823,
+            "inference": 0.3600561320781708,
+            "abs_diff": 0.0005864799022674561
+          },
+          "maia_top2_prob_1900": {
+            "training": 0.22218547761440277,
+            "inference": 0.22356395423412323,
+            "abs_diff": 0.001378476619720459
+          },
+          "maia_top1_top2_gap_1900": {
+            "training": 0.13845713436603546,
+            "inference": 0.13649217784404755,
+            "abs_diff": 0.001964956521987915
+          },
+          "opp_p2_entropy_1900": {
+            "training": 0.9836215972900391,
+            "inference": 0.984599232673645,
+            "abs_diff": 0.000977635383605957
+          },
+          "opp_p2_top1_prob_1900": {
+            "training": 0.4407671391963959,
+            "inference": 0.4437524676322937,
+            "abs_diff": 0.002985328435897827
+          },
+          "opp_p2_sol_prob_1900": {
+            "training": 0.43393370509147644,
+            "inference": 0.43009963631629944,
+            "abs_diff": 0.003834068775177002
+          },
+          "maia_log_prob_1900": {
+            "training": -6.019867897033691,
+            "inference": -6.021495342254639,
+            "abs_diff": 0.0016274452209472656
+          },
+          "maia_p3_log_prob_1900": {
+            "training": -1.5324325561523438,
+            "inference": -1.5350836515426636,
+            "abs_diff": 0.0026510953903198242
+          },
+          "maia_p3_slope": {
+            "training": 0.05253700911998749,
+            "inference": 0.05259750783443451,
+            "abs_diff": 6.0498714447021484e-05
+          },
+          "maia_full_chain_log_1900": {
+            "training": -7.554867744445801,
+            "inference": -7.559146404266357,
+            "abs_diff": 0.004278659820556641
+          },
+          "maia_calc_burden_1900": {
+            "training": 0.5567950010299683,
+            "inference": 0.5611234903335571,
+            "abs_diff": 0.004328489303588867
+          }
+        }
+      },
+      "live_minus_cached_elo": 3
+    }
+  ],
+  "limitations": [
+    "Small deterministic sample, not population estimates.",
+    "Live inference may initialize Maia-2 weights/cache.",
+    "Small numeric differences may reflect batch precision; default vectors can conceal failed extractions.",
+    "Cached and live predictions compared; no independent batch model reproduction."
+  ]
+}
